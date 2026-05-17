@@ -1,0 +1,10 @@
+{
+  "Prefab": "entity/mirrorcamera.prefab",
+  "Title": "MirrorCamera",
+  "Description": "MirrorCamera",
+  "Category": "MirrorCamera",
+  "IncludeCode": true,
+  "Developer": true,
+  "__references": [],
+  "__version": 0
+}

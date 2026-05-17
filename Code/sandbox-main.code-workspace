@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../../../sbox/sandbox-main"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
